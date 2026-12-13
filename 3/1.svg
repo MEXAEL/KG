@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="420">
+    <line x1="210" y1="10" x2="366" y2="85" stroke="black" stroke-width="1" />
+    <line x1="366" y1="85" x2="405" y2="255" stroke="black" stroke-width="1" />
+    <line x1="405" y1="255" x2="297" y2="390" stroke="black" stroke-width="1" />
+    <line x1="297" y1="390" x2="123" y2="390" stroke="black" stroke-width="1" />
+    <line x1="123" y1="390" x2="15" y2="255" stroke="black" stroke-width="1" />
+    <line x1="15" y1="255" x2="54" y2="85" stroke="black" stroke-width="1" />
+    <line x1="54" y1="85" x2="210" y2="10" stroke="black" stroke-width="1" />
+</svg>
