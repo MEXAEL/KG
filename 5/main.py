@@ -68,11 +68,9 @@ def screen(img1, img2):
 
 
 class Application:
-    "класс программы обработки изображений по варианту 9"
-
     def __init__(self, root):
         self.root = root
-        self.root.title("Лабораторная работа № 5 — вариант 9")
+        self.root.title("Лабораторная работа № 5")
         self.root.geometry("1100x760")
         self.root.minsize(720, 480)
 
